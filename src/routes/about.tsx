@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import foundersImage from "@/assets/founders.png.asset.json";
+import founderImage from "../assets/founder_image.png";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -80,7 +80,7 @@ function AboutPage() {
           </div>
           <figure className="relative w-full aspect-[16/9] overflow-hidden bg-muted max-w-5xl">
            <img
-              src="/founder_image.png"
+              src={founderImage}
               alt="Portrait of the T2T founding team."
               loading="lazy"
               className="h-full w-full object-cover"

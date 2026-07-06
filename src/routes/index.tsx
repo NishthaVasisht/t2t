@@ -10,7 +10,7 @@ import foodIdli from "@/assets/food-idli.jpg";
 import foodWrap from "@/assets/food-wrap.jpg";
 import foodLassi from "@/assets/food-lassi.jpg";
 import heroVideo from "@/assets/hero-station.mp4.asset.json";
-import foundersImage from "@/assets/founders.png.asset.json";
+import founderImage from "../assets/founder_image.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -927,7 +927,7 @@ function Founders() {
         </div>
         <figure className="lg:col-span-7 relative w-full aspect-[4/3] overflow-hidden bg-muted">
           <img
-            src={foundersImage.url}
+              src={founderImage}
             alt="Portrait of the T2T founding team."
             loading="lazy"
             className="h-full w-full object-cover"
