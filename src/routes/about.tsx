@@ -79,8 +79,8 @@ function AboutPage() {
             </h2>
           </div>
           <figure className="relative w-full aspect-[16/9] overflow-hidden bg-muted max-w-5xl">
-            <img
-              src={foundersImage.url}
+           <img
+              src="/founder_image.png"
               alt="Portrait of the T2T founding team."
               loading="lazy"
               className="h-full w-full object-cover"
